@@ -1,5 +1,7 @@
 # Boîte à outils Microsoft 365, TAQA Morocco
 
+*[English version](https://github.com/samy623/TAQA-Toolbox-Showcase)*
+
 Portail de formation interne que j'ai conçu et développé seul pendant mon stage en génie logiciel (Université Laval, GLO-2580), de mai à juillet 2026, chez TAQA Morocco, premier producteur privé d'électricité au Maroc.
 
 > Le code source appartient à TAQA Morocco et reste privé. Ce dépôt présente l'architecture, les choix techniques et des captures de l'application.
